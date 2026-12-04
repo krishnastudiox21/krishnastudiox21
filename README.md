@@ -1,4 +1,6 @@
-<div align="center"><img src="./id-dashboard.svg?v=1" alt="ID &amp; Dashboard" width="100%" />
+<div align="center">
+  <img src="./connect.svg?v=1" alt="Connect With Krishna Studiox" width="100%" />
+  <img src="./id-dashboard.svg?v=1" alt="ID &amp; Dashboard" width="100%" />
   <img src="./hero.svg?v=1" alt="RAM krishnastudiox21 Hero Banner" width="100%" />
   <img src="./about-life.svg?v=1" alt="About &amp; Hobbies" width="100%" />
   <img src="./stack.svg?v=1" alt="Tech Stack &amp; Craft" width="100%" />
