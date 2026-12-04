@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
+  <img src="./hero.svg?v=1" alt="RAM krishnastudiox21 Hero Banner" width="100%" />
+</div>
 
-<!--
-**krishnastudiox21/krishnastudiox21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+* **Name:** RAM ✳ (`krishnastudiox21`)
+* **Location:** Agra, India
+* **Motto:** `VENI VIDI VICI`
+* **Focus:** Animated SVGs, UI/visual experiments, and clean developer workflows
 
-Here are some ideas to get you started:
+### Projects & Builds
+| Build | Focus | Status |
+| :--- | :--- | :--- |
+| **Animated GitHub Profile** | Pure SVG + CSS/SMIL portfolio | In Progress |
+| **Visual & Creative Experiments** | Motion, shaders/ASCII, and dark UI | Active |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect
+* **GitHub:** [github.com/krishnastudiox21](https://github.com/krishnastudiox21)
+* **Email:** `krishnastudiox27@gmail.com`
