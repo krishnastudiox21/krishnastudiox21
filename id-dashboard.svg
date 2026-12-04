@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%">
+  <defs>
+    <linearGradient id="idBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0e16" />
+      <stop offset="50%" stop-color="#150e1c" />
+      <stop offset="100%" stop-color="#0c0d14" />
+    </linearGradient>
+    <linearGradient id="idBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="40%" stop-color="#f472b6" />
+      <stop offset="75%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="lanyardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#7f1d1d" />
+    </linearGradient>
+    <pattern id="idGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <style>
+    .id-frame { fill: url(#idBg); stroke: url(#idBorder); stroke-width: 1.8; }
+    .id-panel { fill: rgba(255, 255, 255, 0.03); stroke: rgba(255, 255, 255, 0.11); stroke-width: 1.2; }
+    .id-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .id-sans { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .id-swing { transform-box: fill-box; transform-origin: 50% 0%; animation: idSwing 4.5s ease-in-out infinite both; }
+    .id-bar-1 { transform-box: fill-box; transform-origin: bottom; animation: idPulseBar 2.8s ease-in-out infinite both; }
+    .id-bar-2 { transform-box: fill-box; transform-origin: bottom; animation: idPulseBar 3.2s ease-in-out 0.3s infinite both; }
+    .id-bar-3 { transform-box: fill-box; transform-origin: bottom; animation: idPulseBar 2.5s ease-in-out 0.6s infinite both; }
+
+    @keyframes idSwing {
+      0%, 100% { transform: rotate(-2.4deg); }
+      50% { transform: rotate(2.4deg); }
+    }
+    @keyframes idPulseBar {
+      0%, 100% { transform: scaleY(0.88); }
+      50% { transform: scaleY(1); }
+    }
+  </style>
+
+  
+  <rect x="8" y="8" width="1184" height="424" rx="22" class="id-frame" />
+  <rect x="8" y="8" width="1184" height="424" rx="22" fill="url(#idGrid)" />
+
+  
+  <g transform="translate(185, 16)">
+    
+    <circle cx="0" cy="8" r="6" fill="#ef4444" />
+
+    
+    <g class="id-swing">
+      
+      <path d="M 0 12 L -52 72 L 52 72 Z" fill="none" stroke="url(#lanyardGrad)" stroke-width="5" stroke-linejoin="round" />
+      <rect x="-12" y="64" width="24" height="14" rx="4" fill="#1e293b" stroke="#94a3b8" stroke-width="1.2" />
+
+      
+      <rect x="-118" y="76" width="236" height="318" rx="18" fill="#10121d" stroke="#ef4444" stroke-width="1.8" />
+      <rect x="-102" y="92" width="204" height="76" rx="12" fill="rgba(239,68,68,0.12)" stroke="rgba(239,68,68,0.35)" />
+
+      
+      <circle cx="0" cy="130" r="24" fill="#090a11" stroke="#f472b6" stroke-width="2" />
+      <circle cx="0" cy="130" r="7" fill="#ef4444" />
+
+      
+      <text x="0" y="196" text-anchor="middle" fill="#f8fafc" font-size="18" font-weight="800" class="id-sans">Krishna Sharma</text>
+      <text x="0" y="218" text-anchor="middle" fill="#ef4444" font-size="12" font-weight="700" class="id-mono">@krishnastudiox21</text>
+
+      <line x1="-88" y1="238" x2="88" y2="238" stroke="rgba(255,255,255,0.1)" />
+
+      <text x="-88" y="264" fill="#94a3b8" font-size="11.5" class="id-mono">BASE</text>
+      <text x="88" y="264" text-anchor="end" fill="#e2e8f0" font-size="12" font-weight="600" class="id-sans">Agra, India</text>
+
+      <text x="-88" y="290" fill="#94a3b8" font-size="11.5" class="id-mono">STUDIO</text>
+      <text x="88" y="290" text-anchor="end" fill="#22d3ee" font-size="12" font-weight="600" class="id-sans">Krishna Studiox</text>
+
+      <text x="-88" y="316" fill="#94a3b8" font-size="11.5" class="id-mono">MODE</text>
+      <text x="88" y="316" text-anchor="end" fill="#f472b6" font-size="12" font-weight="600" class="id-sans">Dark / SVG / Motion</text>
+
+      
+      <rect x="-84" y="340" width="168" height="36" rx="8" fill="#090a11" />
+      <rect x="-70" y="348" width="4" height="20" fill="#e2e8f0" />
+      <rect x="-60" y="348" width="2" height="20" fill="#94a3b8" />
+      <rect x="-52" y="348" width="6" height="20" fill="#e2e8f0" />
+      <rect x="-40" y="348" width="3" height="20" fill="#22d3ee" />
+      <rect x="-30" y="348" width="5" height="20" fill="#e2e8f0" />
+      <rect x="-18" y="348" width="2" height="20" fill="#ef4444" />
+      <rect x="-10" y="348" width="6" height="20" fill="#e2e8f0" />
+      <rect x="4" y="348" width="3" height="20" fill="#a78bfa" />
+      <rect x="14" y="348" width="5" height="20" fill="#e2e8f0" />
+      <rect x="26" y="348" width="2" height="20" fill="#94a3b8" />
+      <rect x="34" y="348" width="6" height="20" fill="#e2e8f0" />
+      <rect x="48" y="348" width="3" height="20" fill="#f472b6" />
+      <rect x="58" y="348" width="5" height="20" fill="#e2e8f0" />
+    </g>
+  </g>
+
+  
+  <g transform="translate(345, 34)">
+    <text x="0" y="18" fill="#22d3ee" font-size="12.5" font-weight="700" class="id-mono">// LIVE PROFILE TELEMETRY</text>
+    <text x="0" y="50" fill="#f8fafc" font-size="26" font-weight="800" class="id-sans">Creator &amp; Builder Dashboard</text>
+    <text x="0" y="76" fill="#94a3b8" font-size="14" class="id-sans">Visual cards, automated workflows, creative edits, and steady daily momentum.</text>
+
+    
+    <g transform="translate(0, 100)">
+      <rect x="0" y="0" width="256" height="92" rx="14" class="id-panel" />
+      <text x="18" y="28" fill="#94a3b8" font-size="11.5" class="id-mono">PROFILE UI</text>
+      <text x="18" y="60" fill="#f8fafc" font-size="22" font-weight="800" class="id-sans">Zero-JS SVG</text>
+      <text x="18" y="80" fill="#34d399" font-size="11.5" class="id-mono">● GitHub safe &amp; crisp</text>
+
+      <rect x="274" y="0" width="256" height="92" rx="14" class="id-panel" />
+      <text x="292" y="28" fill="#94a3b8" font-size="11.5" class="id-mono">AUTOMATION</text>
+      <text x="292" y="60" fill="#f8fafc" font-size="22" font-weight="800" class="id-sans">Actions Ready</text>
+      <text x="292" y="80" fill="#22d3ee" font-size="11.5" class="id-mono">● Workflow verified</text>
+
+      <rect x="548" y="0" width="256" height="92" rx="14" class="id-panel" />
+      <text x="566" y="28" fill="#94a3b8" font-size="11.5" class="id-mono">AESTHETIC</text>
+      <text x="566" y="60" fill="#f8fafc" font-size="22" font-weight="800" class="id-sans">Midnight Neon</text>
+      <text x="566" y="80" fill="#f472b6" font-size="11.5" class="id-mono">● Crimson / Cyan / Violet</text>
+    </g>
+
+    
+    <g transform="translate(0, 212)">
+      <rect x="0" y="0" width="392" height="166" rx="14" class="id-panel" />
+      <text x="20" y="28" fill="#f8fafc" font-size="14" font-weight="700" class="id-sans">Focus Balance</text>
+      <text x="20" y="47" fill="#94a3b8" font-size="11.5" class="id-mono">Design · Code · Media</text>
+
+      
+      <g transform="translate(26, 68)">
+        <rect x="0" y="18" width="94" height="62" rx="8" fill="#ef4444" fill-opacity="0.8" class="id-bar-1" />
+        <text x="47" y="96" text-anchor="middle" fill="#cbd5e1" font-size="11" class="id-mono">Visuals</text>
+
+        <rect x="122" y="8" width="94" height="72" rx="8" fill="#22d3ee" fill-opacity="0.8" class="id-bar-2" />
+        <text x="169" y="96" text-anchor="middle" fill="#cbd5e1" font-size="11" class="id-mono">Code</text>
+
+        <rect x="244" y="24" width="94" height="56" rx="8" fill="#a78bfa" fill-opacity="0.8" class="id-bar-3" />
+        <text x="291" y="96" text-anchor="middle" fill="#cbd5e1" font-size="11" class="id-mono">Edits</text>
+      </g>
+    </g>
+
+    
+    <g transform="translate(412, 212)">
+      <rect x="0" y="0" width="392" height="166" rx="14" class="id-panel" />
+      <text x="20" y="28" fill="#f8fafc" font-size="14" font-weight="700" class="id-sans">Currently Shipping</text>
+      <text x="20" y="56" fill="#e2e8f0" font-size="13" class="id-sans">• Modular SVG cards for krishnastudiox21</text>
+      <text x="20" y="82" fill="#e2e8f0" font-size="13" class="id-sans">• Cache-busted README layout &amp; workflows</text>
+      <text x="20" y="108" fill="#e2e8f0" font-size="13" class="id-sans">• Short-form visual &amp; motion experiments</text>
+      <text x="20" y="142" fill="#94a3b8" font-size="11.5" class="id-mono">STATUS: ONLINE // BUILDING DAILY</text>
+    </g>
+  </g>
+</svg>
