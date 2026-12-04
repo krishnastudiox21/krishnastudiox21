@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./hero.svg?v=1" alt="RAM krishnastudiox21 Hero Banner" width="100%" />
+  <img src="./hero.svg?v=1" <div align="center">
+  <img src="./about-life.svg?v=1" alt="About & Hobbies" width="100%" />
+</div>alt="RAM krishnastudiox21 Hero Banner" width="100%" />
 </div>
 
 ### About Me
